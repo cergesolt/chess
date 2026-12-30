@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Шахматы" />
+    <meta name="theme-color" content="#1d2a4a" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; worker-src 'self' blob:; manifest-src 'self'"
+    />
+    <title>Шахматное королевство</title>
+    <script type="module" crossorigin src="./assets/index-Mn5dfvgM.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CfTJJ0_3.css">
+  </head>
+  <body>
+    <div id="root">
+      <!-- Экран загрузки: React заменит его, как только интерфейс будет готов. -->
+      <div
+        style="
+          position: fixed;
+          inset: 0;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 12px;
+          background: radial-gradient(circle at 50% 30%, #2f4a80, #1d2a4a 70%);
+          color: #fff8e7;
+          font-family: 'Segoe UI', system-ui, sans-serif;
+        "
+      >
+        <div style="font-size: 96px; color: #ffc94d">♔</div>
+        <div style="font-size: 28px">Шахматное королевство</div>
+        <div style="font-size: 16px; opacity: 0.7">Загрузка…</div>
+      </div>
+    </div>
+  </body>
+</html>
