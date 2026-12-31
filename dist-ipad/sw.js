@@ -1,9 +1,9 @@
 // Сгенерировано vite.ipad.config.ts — не редактировать вручную.
-const CACHE = "chess-kingdom-1.0.0-aeccc4832174"
+const CACHE = "chess-kingdom-1.0.0-e170ead96ee4"
 const FILES = [
   "./",
-  "assets/index-CfTJJ0_3.css",
-  "assets/index-Mn5dfvgM.js",
+  "assets/index-GVqPke-L.css",
+  "assets/index-qCm5smkj.js",
   "engine/stockfish-19-lite-single.js",
   "engine/stockfish-19-lite-single.wasm",
   "icons/apple-touch-icon.png",
